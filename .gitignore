@@ -1,0 +1,21 @@
+# Go build
+/bin/
+/obj/
+
+# Dependency directories
+/vendor/
+
+# OS files
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# IDE/editor files
+.idea/
+.vscode/
